@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#dce7ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="1200" height="800" rx="42" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M175 170h450l70 105-86 101 65 105-98 142H180l-83-128 72-105-60-98Z" fill="#fff" stroke="#b7c6e8" stroke-width="5"/>
+    <path d="M256 236h287l47 72-59 68 43 69-65 93H260l-55-84 48-69-40-65Z" fill="#7c5cff" opacity=".16"/>
+    <circle cx="264" cy="254" r="39" fill="#ff6b78"/><circle cx="513" cy="316" r="39" fill="#28d7c0"/><circle cx="307" cy="478" r="39" fill="#ffcc55"/><circle cx="503" cy="515" r="39" fill="#5e83ff"/>
+    <g fill="#38445f"><rect x="254" y="222" width="20" height="64" rx="9"/><rect x="481" y="306" width="64" height="20" rx="9"/><rect x="275" y="468" width="64" height="20" rx="9"/><rect x="493" y="483" width="20" height="64" rx="9"/></g>
+    <g fill="#f7f9ff" stroke="#a9b9df" stroke-width="5">
+      <path d="M776 210h116l22 46-19 172H773l-19-172Z"/><path d="M938 210h116l22 46-19 172H935l-19-172Z"/>
+    </g>
+    <g fill="#ff6b78"><circle cx="800" cy="283" r="20"/><circle cx="850" cy="283" r="20"/><circle cx="825" cy="337" r="20"/></g>
+    <g fill="#28d7c0"><circle cx="962" cy="283" r="20"/><circle cx="1012" cy="283" r="20"/></g>
+    <g fill="#fff" stroke="#a9b9df" stroke-width="5"><rect x="775" y="515" width="284" height="92" rx="24"/></g>
+    <circle cx="831" cy="561" r="26" fill="#ffcc55"/><circle cx="908" cy="561" r="26" fill="#5e83ff"/><circle cx="985" cy="561" r="26" fill="#d8dfef"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="70" y="88" fill="#5e43de" font-size="24" font-weight="700" letter-spacing="5">SCREW-OUT PUZZLE</text>
+    <text x="70" y="130" fill="#33405d" fill-opacity=".7" font-size="18">MATCH · SORT · SOLVE</text>
+  </g>
+</svg>
