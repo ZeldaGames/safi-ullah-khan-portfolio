@@ -362,7 +362,8 @@ body.light .gradient-text { background: linear-gradient(110deg, #25294a, #7154e8
 
 .contact-shell {
   display: grid;
-  grid-template-columns: .85fr 1.15fr;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: center;
   gap: 55px;
   padding: 60px;
   border: 1px solid var(--line);
@@ -371,24 +372,10 @@ body.light .gradient-text { background: linear-gradient(110deg, #25294a, #7154e8
   box-shadow: var(--shadow);
 }
 .contact-copy h2 { margin-bottom: 20px; }
-.contact-links { display: grid; gap: 8px; margin-top: 35px; }
+.contact-links { display: grid; gap: 12px; text-align: center; }
 .contact-links a { font-weight: 700; }
-.contact-links span { color: var(--muted); font-size: .9rem; }
-.contact-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.contact-form label { display: grid; gap: 7px; font-size: .78rem; font-weight: 700; color: var(--muted); }
-.contact-form label:nth-child(4), .contact-form .btn, .form-note { grid-column: 1 / -1; }
-input, textarea, select {
-  width: 100%;
-  border: 1px solid var(--line);
-  background: color-mix(in srgb, var(--card-solid) 82%, transparent);
-  color: var(--text);
-  border-radius: 13px;
-  padding: 13px 14px;
-  outline: none;
-}
-input:focus, textarea:focus, select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(124,92,255,.12); }
-textarea { resize: vertical; }
-.form-note { font-size: .74rem; }
+.contact-links > span { color: var(--muted); font-size: .9rem; }
+
 
 .site-footer { border-top: 1px solid var(--line); padding: 50px 0 30px; }
 .footer-grid { display: grid; grid-template-columns: 1fr auto; gap: 30px; }
@@ -442,8 +429,6 @@ textarea { resize: vertical; }
   .timeline-item { grid-template-columns: 1fr; gap: 9px; }
   .timeline-dot { display: none; }
   .contact-shell { padding: 34px 22px; }
-  .contact-form { grid-template-columns: 1fr; }
-  .contact-form label { grid-column: 1/-1; }
   .footer-grid { grid-template-columns: 1fr; }
   .social-links { grid-template-columns: repeat(2, max-content); }
   .footer-bottom { flex-direction: column; gap: 8px; }

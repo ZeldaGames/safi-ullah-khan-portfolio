@@ -59,10 +59,3 @@ window.addEventListener('pointermove', event => {
 });
 
 document.getElementById('currentYear').textContent = new Date().getFullYear();
-
-document.getElementById('contactForm').addEventListener('submit', event => {
-  event.preventDefault();
-  const note = document.getElementById('formNote');
-  note.textContent = 'Thank you! This is a demo form. Connect it to Formspree, EmailJS or your own backend to receive messages.';
-  note.style.color = 'var(--primary-2)';
-});
